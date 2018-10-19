@@ -1,6 +1,6 @@
 # Filename convention
 
-All [FCDR_MVIRISRF]() dataset files are named according to the convention
+All [FCDR_MVIRISRF](https://github.com/FIDUCEO/FCDR_MVIRISRF) dataset files are named according to the convention
 
     kkk_METx_yyyyddd_yyyyddd_vvvv-ttttttt_mmmmm_nn
 
