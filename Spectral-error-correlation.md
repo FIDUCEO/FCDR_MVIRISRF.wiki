@@ -1,4 +1,4 @@
-# Spectral error correlation matrices
+# Spectral error correlation matrix
 
 ## Absolute
 
