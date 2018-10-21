@@ -1,4 +1,4 @@
-# Filename convention
+# Filenames
 
 All [FCDR_MVIRISRF](https://github.com/FIDUCEO/FCDR_MVIRISRF) dataset files are named according to the convention
 
