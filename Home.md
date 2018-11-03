@@ -1,1 +1,1 @@
-Welcome to the [FCDR_MVIRISRF](https://github.com/FIDUCEO/FCDR_MVIRISRF) wiki!
+Welcome to the [FIDUCEO in-flight MVIRI VIS spectral response function](https://github.com/FIDUCEO/FCDR_MVIRISRF) wiki!
