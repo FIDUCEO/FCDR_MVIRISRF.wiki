@@ -1,4 +1,4 @@
-# Uncertainty-normalized residuals
+# Normalized residuals
 
 ![Spectral response function](https://github.com/FIDUCEO/FCDR_MVIRISRF/wiki/resources/7-nres.jpg)
 
